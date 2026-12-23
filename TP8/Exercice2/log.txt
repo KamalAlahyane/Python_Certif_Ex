@@ -1,0 +1,2 @@
+[2026-12-23 15:51:54.984740] Tâche effectuée sur Serveur X
+[2026-12-23 15:51:54.985939] Connexion à Base Y effectuée.
